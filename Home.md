@@ -1,5 +1,3 @@
-xReducer - Documentation
-
 ### Terminologies
   - Handlers
   - Actions
