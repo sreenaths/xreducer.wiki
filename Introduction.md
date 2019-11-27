@@ -6,7 +6,12 @@ Redux is an awesome library, no doubt about that. But it makes us write a lot of
 
 xReducer helps you avoid some of the boilerplate, and create reducers from a set of simple functions / handlers or  actions!?
 
-### Underlying Architecture
+### Architecture
+Underlying architecture of xReducer is pretty simple.
+
+It provides a **createReducer** function that accepts a map of functions as argument. These functions would be converted into respective actions, and would be provided to the user via reducer.getActions function when needed.
+
+### Under The Hood
 Under the hood we use Redux! 
  
 xReducer is just a set of javascript functions to create a reducers, and have literally zero hard dependencies! So you can right away use it in any Redux project along with existing reducers. No migration is required!
