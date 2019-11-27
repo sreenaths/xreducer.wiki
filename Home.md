@@ -64,5 +64,5 @@ ___
 
 #### [Prior Art](https://github.com/sreenaths/xreducer/wiki/Prior-Art)
 #### [License](https://github.com/sreenaths/xreducer/blob/master/LICENSE)
-#### [Issues](https://github.com/sreenaths/xreducer/issues) 
+#### [Issues](https://github.com/sreenaths/xreducer/issues)  [![GitHub issues](https://img.shields.io/github/issues/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/issues)
 #### [Automated Tests](https://github.com/sreenaths/xreducer/actions)
