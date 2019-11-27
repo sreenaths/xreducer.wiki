@@ -11,7 +11,7 @@ Underlying architecture of xReducer is pretty simple.
 
 It provides a **createReducer** function that accepts a map of functions as argument. These functions would be converted into respective actions, and would be provided to the user via reducer.getActions function when needed.
 
-**In place of a reducer switch case we now have a handler function.**
+**In place of a reducer switch case we now have a handler function!**
 
 ### Under The Hood
 Under the hood we use Redux! 
