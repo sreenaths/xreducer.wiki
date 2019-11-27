@@ -57,3 +57,7 @@ ___
   - [Integration tests](https://github.com/sreenaths/xreducer/wiki/Running-Tests#integration-tests)
   - [Perf Test](https://github.com/sreenaths/xreducer/wiki/Running-Tests#perf-tests)
   - [Dummy app](https://github.com/sreenaths/xreducer/wiki/Running-Tests#dummy-app)
+
+___
+
+### [Prior Art](https://github.com/sreenaths/xreducer/wiki/Prior-Art)
