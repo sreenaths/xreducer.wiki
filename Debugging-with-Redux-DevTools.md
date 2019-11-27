@@ -1,3 +1,3 @@
-  - Action Type
-  - Reducer Name in action type
-  - Custom Action Type
+### Action Type
+### Reducer Name in action type
+### Custom Action Type
