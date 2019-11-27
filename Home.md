@@ -62,4 +62,7 @@ ___
 
 ___
 
-### [Prior Art](https://github.com/sreenaths/xreducer/wiki/Prior-Art)
+#### [Prior Art](https://github.com/sreenaths/xreducer/wiki/Prior-Art)
+#### [License](https://github.com/sreenaths/xreducer/blob/master/LICENSE)
+#### [Issues](https://github.com/sreenaths/xreducer/issues) 
+#### [Automated Tests](https://github.com/sreenaths/xreducer/actions)
