@@ -49,6 +49,7 @@ ___
     - Helpers
     - builders
   - [Frozen objects](https://github.com/sreenaths/xreducer/wiki/Development#frozen-objects)
+  - [Contributions & Bug Report](https://github.com/sreenaths/xreducer/wiki/Development#contributions--bug-report)
 
 ### [Running Tests](https://github.com/sreenaths/xreducer/wiki/Running-Tests)
   - [UTs](https://github.com/sreenaths/xreducer/wiki/Running-Tests#uts)
