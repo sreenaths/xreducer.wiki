@@ -1,13 +1,13 @@
-### Terminologies
-  - Handlers
-  - Actions
-  - Action Types
+### [Terminologies](https://github.com/sreenaths/xreducer/wiki/Terminologies)
+  - [Handlers](https://github.com/sreenaths/xreducer/wiki/Terminologies#handlers)
+  - [Actions](https://github.com/sreenaths/xreducer/wiki/Terminologies#actions)
+  - [Action Types](https://github.com/sreenaths/xreducer/wiki/Terminologies#action-types)
 
-### APIs
-  - createReducer
-  - action
-  - func
-  - reduxThunk
+### [APIs](https://github.com/sreenaths/xreducer/wiki/APIs)
+  - [createReducer](https://github.com/sreenaths/xreducer/wiki/APIs#createReducer)
+  - [action](https://github.com/sreenaths/xreducer/wiki/APIs#action)
+  - [func](https://github.com/sreenaths/xreducer/wiki/APIs#func)
+  - [reduxThunk](https://github.com/sreenaths/xreducer/wiki/APIs#reduxthunk)
 
 ***
 
