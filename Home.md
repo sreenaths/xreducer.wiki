@@ -1,3 +1,4 @@
+### [Introduction](https://github.com/sreenaths/xreducer/wiki/Introduction)
 ### [Terminologies](https://github.com/sreenaths/xreducer/wiki/Terminologies)
   - [Handlers](https://github.com/sreenaths/xreducer/wiki/Terminologies#handlers)
   - [Actions](https://github.com/sreenaths/xreducer/wiki/Terminologies#actions)
