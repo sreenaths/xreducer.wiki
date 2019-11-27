@@ -1,3 +1,3 @@
-* Handlers
-* Actions
-* Action Types
+### Handlers
+### Actions
+### Action Types
