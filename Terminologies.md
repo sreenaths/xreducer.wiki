@@ -3,4 +3,4 @@
 ### Action Types
 
 ***
-#### [◀ Introduction](https://github.com/sreenaths/xreducer/wiki#introduction) | [APIs ▶ ](https://github.com/sreenaths/xreducer/wiki#apis)
+#### [◀ Introduction](https://github.com/sreenaths/xreducer/wiki/Introduction) | [APIs ▶ ](https://github.com/sreenaths/xreducer/wiki/Apis)
