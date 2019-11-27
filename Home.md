@@ -49,7 +49,7 @@ ___
   - [yarn](https://github.com/sreenaths/xreducer/wiki/Installation#yarn)
 
 ### [Development](https://github.com/sreenaths/xreducer/wiki/Development)
-  - [Architecture](https://github.com/sreenaths/xreducer/wiki/Development#architecture)
+  - [More On Architecture](https://github.com/sreenaths/xreducer/wiki/Development#architecture)
     - We will do the dispatching for you
     - Action Builders
     - Action Object
