@@ -7,3 +7,6 @@ Huge love to all contributors involved in the below:
 
 #### [2. react-redux](https://github.com/reduxjs/react-redux)
   Official React bindings for Redux.
+
+***
+#### [◀ Home](https://github.com/sreenaths/xreducer/wiki)
