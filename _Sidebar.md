@@ -1,48 +1,7 @@
-### Terminologies
-  - Handlers
-  - Actions
-  - Action Types
-
-### APIs
-  - createReducer
-  - action
-  - func
-  - reduxThunk
-
-***
-
-### Usage
-  - Creating reducers
-  - Connect With React Component
-  - Handler Composition
-  - Reducer Composition
-  - Debounce
-  - Computed properties
-
-### Extending functionalities
-  - Immutable Helpers
-    - Immer Support
-    - Immutability Helper
-  - Adding a persistance layer - localStorage
-
-### Debugging with Redux DevTools
-  - Action Type
-  - Reducer Name in action type
-  - Custom Action Type
-
-___
-
-### Installation
-  - npm
-  - yarn
-
-### Development
-  - Architecture
-  - Code structure
-  - Frozen objects
-
-### Running Tests
-  - UTs
-  - Integration tests
-  - Perf Test
-  - Dummy app
+### Quick Links
+[Home](https://github.com/sreenaths/xreducer/wiki)
+[Reducer composition(https://github.com/sreenaths/xreducer/blob/master/tests/unit/createReducer/reducerComposition.test.js)
+[Immer support(https://github.com/sreenaths/xreducer/blob/master/tests/unit/createReducer/onStateChange.test.js#L12)
+[Persisting data using localStorage(https://github.com/sreenaths/xreducer/blob/master/tests/unit/createReducer/onStateChange.test.js#L106)
+[Debouncing actions](https://github.com/sreenaths/xreducer/blob/master/tests/unit/action.test.js#L50)
+[Thunk support](https://github.com/sreenaths/xreducer/blob/master/tests/unit/reduxThunk.test.js)
