@@ -1,4 +1,4 @@
-  - UTs
-  - Integration tests
-  - Perf Test
-  - Dummy app
+### UTs
+### Integration tests
+### Perf Test
+### Dummy app
