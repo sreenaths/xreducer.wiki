@@ -13,4 +13,5 @@ xReducer is just a set of javascript functions to create a reducers, and have li
 
 By wrapping Redux we get to leverage its mature architecture, whilst also being able to support the amazing tooling that has formed around it. For example, we support the Redux Dev Tools Extension out of the box.
 
+***
 #### [Terminologies ▶ ](https://github.com/sreenaths/xreducer/wiki/Terminologies)
