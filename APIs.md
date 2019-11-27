@@ -1,0 +1,4 @@
+* createReducer
+* action
+* func
+* reduxThunk
