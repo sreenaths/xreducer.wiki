@@ -12,3 +12,5 @@ Under the hood we use Redux!
 xReducer is just a set of javascript functions to create a reducers, and have literally zero hard dependencies! So you can right away use it in any Redux project along with existing reducers. No migration is required!
 
 By wrapping Redux we get to leverage its mature architecture, whilst also being able to support the amazing tooling that has formed around it. For example, we support the Redux Dev Tools Extension out of the box.
+
+#### [Terminologies ▶ ](https://github.com/sreenaths/xreducer/wiki/Terminologies)
