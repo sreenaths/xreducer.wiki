@@ -1,4 +1,6 @@
 ### [Introduction](https://github.com/sreenaths/xreducer/wiki/Introduction)
+  - [Why Do I Need This?](https://github.com/sreenaths/xreducer/wiki/Introduction#why-do-i-need-this)
+
 ### [Terminologies](https://github.com/sreenaths/xreducer/wiki/Terminologies)
   - [Handlers](https://github.com/sreenaths/xreducer/wiki/Terminologies#handlers)
   - [Actions](https://github.com/sreenaths/xreducer/wiki/Terminologies#actions)
