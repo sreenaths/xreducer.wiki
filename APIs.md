@@ -1,4 +1,4 @@
-* createReducer
-* action
-* func
-* reduxThunk
+### createReducer
+### action
+### func
+### reduxThunk
