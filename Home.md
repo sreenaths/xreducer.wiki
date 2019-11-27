@@ -1,3 +1,7 @@
+[![npm version](https://badge.fury.io/js/xreducer.svg)](https://badge.fury.io/js/xreducer)
+[![GitHub issues](https://img.shields.io/github/issues/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/issues)
+[![GitHub license](https://img.shields.io/github/license/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/blob/master/LICENSE)
+
 ### [Introduction](https://github.com/sreenaths/xreducer/wiki/Introduction)
   - [Why Do I Need This?](https://github.com/sreenaths/xreducer/wiki/Introduction#why-do-i-need-this)
 
@@ -64,5 +68,9 @@ ___
 
 #### [Prior Art](https://github.com/sreenaths/xreducer/wiki/Prior-Art)
 #### [Automated Tests](https://github.com/sreenaths/xreducer/actions)  
-[![GitHub license](https://img.shields.io/github/license/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/blob/master/LICENSE)
+
+[![npm version](https://badge.fury.io/js/xreducer.svg)](https://badge.fury.io/js/xreducer)
 [![GitHub issues](https://img.shields.io/github/issues/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/issues)
+[![GitHub forks](https://img.shields.io/github/forks/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/network)
+[![GitHub stars](https://img.shields.io/github/stars/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/stargazers)
+[![GitHub license](https://img.shields.io/github/license/sreenaths/xreducer)](https://github.com/sreenaths/xreducer/blob/master/LICENSE)
