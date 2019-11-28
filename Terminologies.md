@@ -10,9 +10,12 @@ Following are the 3 action types that comes builtin with xReducer. You can creat
 1. Redux Thunk Actions - Performs side effects logic with dispatch (Needs redux-thunk middleware).
 
 ### Handlers
-They are plain javascript functions, and is executed when the respective action is called by the user. Depending on the action type, they can be executed inside or outside the reducer. While state action handlers are executed inside the reducer, func and reduxThunk action handlers are executed outside the reducer.
+They are plain javascript functions. A handler is always associated with an action, and performs the specific task that the action represents. It is executed when the respective action is called by the user.
 
-**State action handlers are a replacement for the switch cases in a conventional reducer.**
+Depending on the action type, they can be executed inside or outside the reducer. While state action handlers are executed inside the reducer, func and reduxThunk action handlers are executed outside the reducer.
+
+* **A handler can be called from, inside another handler via the this object.**
+* **State action handlers are a replacement for the switch cases in a conventional Redux reducer.**
 
 ***
 #### [◀ Introduction](https://github.com/sreenaths/xreducer/wiki/Introduction) | [APIs ▶ ](https://github.com/sreenaths/xreducer/wiki/Apis)
