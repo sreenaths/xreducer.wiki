@@ -3,7 +3,7 @@ Now let's look into some basic terminologies in xReducer that you would see thro
 ### Actions
 Like in Redux, actions represents specific tasks performed alongside a reducer. But unlike Redux, actions in xReducer are plain javascript functions that you can directly invoke to perform the task.
 
-**There are no action object that you have to manage or dispatch.**
+**There are no action objects that you have to manage or dispatch.**
 
 ### Action Types
 Following are the 3 action types that comes builtin with xReducer. You can also create your own custom types if required.
