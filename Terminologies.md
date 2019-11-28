@@ -6,7 +6,7 @@ Like in Redux, actions represents specific tasks performed alongside a reducer. 
 ### Action Types
 Following are the 3 action types that comes builtin with xReducer. You can also create your own custom types if required.
 1. State Actions - Performs a task inside the reducer and manages state.
-1. Func Actions - Performs a task outside, and are used for implementing side effects logic without dispatch.
+1. Func Actions - Performs a task outside the reducer, and are used for implementing side effects logic without dispatch.
 1. Redux Thunk Actions - Performs side effects logic with dispatch (Needs redux-thunk middleware).
 
 ### Handlers
