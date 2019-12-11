@@ -1,4 +1,4 @@
-xReducer have a very simple set of APIs. It includes createReducer and a set of functions to create action builders.
+xReducer have a very simple API set. We have a createReducer function, and a set of smaller functions for actions.
 
 ### 1. createReducer
 Creates a reducer function based on the provided functions. It supports a configuration parameter to customise your store's behaviour.
@@ -11,6 +11,8 @@ The following arguments are accepted:
   * ```onStateChange```
 
 #### Returns
+Function
+
 #### Examples
 
 ### 2. stateAction / action
